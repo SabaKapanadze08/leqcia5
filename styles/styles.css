@@ -1,0 +1,63 @@
+.html_logo {
+    display: inline-block;
+    margin-top: 54px;
+    margin-left: 52px;
+    vertical-align: middle;
+    width: 223px;
+    height: 58px;
+}
+
+.navigation {
+    display: inline-block;
+    vertical-align: middle;
+
+}
+
+.main{
+color: #8D81FF;
+font-family: "Fira Sans", sans-serif;
+font-size: 26px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+display:inline-block;
+margin-left: 60px;
+vertical-align: middle;
+
+}
+
+.news {
+color: #8D81FF;
+font-family: FiraGO;
+font-size: 26px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+display:inline-block;
+margin-left: 60px;
+vertical-align: middle;
+
+}
+
+.contacts{
+
+color: #8D81FF;
+font-family: FiraGO;
+font-size: 26px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+display:inline-block;
+margin-left: 60px;
+vertical-align: middle;
+}
+
+
+.active {
+    color: #4E6FAE;
+font-family: FiraGO;
+    font-size: 26px;
+    font-style: normal;
+font-weight: 700;
+line-height: normal;
+}
